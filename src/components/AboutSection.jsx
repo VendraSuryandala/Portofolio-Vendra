@@ -58,7 +58,7 @@ export default function AboutSection() {
             className="lg:col-span-7 flex flex-col justify-between gap-6"
           >
             <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8 leading-relaxed text-slate-300 text-base sm:text-[17px] space-y-4">
-              <p className="text-justify">{personalInfo.aboutText}</p>
+              <p>{personalInfo.aboutText}</p>
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
